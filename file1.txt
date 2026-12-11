@@ -5,3 +5,4 @@ Feature 1
 Feature 2
 Feature Rebase
 Cherry-pick
+Commit Setelah Membuat Branch feature/merge-squash
