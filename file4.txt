@@ -1,0 +1,2 @@
+Ini adalah file4.txt
+Ini adalah baris 2 file4.txt
