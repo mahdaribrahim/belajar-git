@@ -1,4 +1,4 @@
 Ini adalah file2.txt
 Ini adalah baris 2 file2.txt
 Feature B
-Feature 2
+Feature 1
