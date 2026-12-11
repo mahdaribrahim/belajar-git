@@ -3,3 +3,4 @@ Ini adalah baris 2 file3.txt
 Feature C
 Feature 2
 Feature Stash
+Cherry-pick
