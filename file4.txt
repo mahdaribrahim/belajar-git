@@ -4,3 +4,4 @@ Ini adalah baris 3 file4.txt
 Feature D
 Feature Rebase
 Cherry-pick
+Merge Squash
