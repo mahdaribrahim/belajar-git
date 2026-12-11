@@ -1,1 +1,2 @@
 Ini adalah file1.txt
+Ini adalah baris 2 file1.txt new file:   file1.tx
